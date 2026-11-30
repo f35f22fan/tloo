@@ -130,7 +130,7 @@ __5
 -en- QUESTIONER Could you have the instrument cough, please?
 -ru- Можете заставить инструмент покашлять?
 
--en- [Cough.]
+-en- RA [Cough.]
 -ru- [Кашель.]
 
 __6
